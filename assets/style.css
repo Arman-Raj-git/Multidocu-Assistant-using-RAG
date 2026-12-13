@@ -1,0 +1,31 @@
+/* Page layout */
+.block-container {max-width: 1100px; padding-top: 3.5rem;}
+
+/* Navigation bar */
+.navbar {display: flex; justify-content: space-between; align-items: center;
+         flex-wrap: wrap; gap: .5rem; padding: .8rem 1.2rem; border-radius: 14px;
+         border: 1px solid rgba(147, 51, 234, .3);}
+.brand {font-weight: 700; font-size: 1.1rem;}
+.badge {padding: .2rem .8rem; border-radius: 999px; font-size: .8rem;
+        background: rgba(147, 51, 234, .15);}
+
+/* Hero banner */
+.hero {text-align: center; color: white; padding: 2.5rem 1.5rem; margin-top: 1rem;
+       border-radius: 20px;
+       background: linear-gradient(120deg, #4f46e5, #9333ea, #db2777);
+       box-shadow: 0 10px 30px rgba(79, 70, 229, .3);}
+.hero h1 {color: white; margin: 0; padding: 0; font-size: 2.3rem;}
+.hero p {margin: .6rem 0 0; opacity: .92;}
+
+/* Step cards */
+.cards {display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 1rem; margin: 1rem 0;}
+.card {padding: 1.3rem; border-radius: 16px; transition: transform .2s;
+       border: 1px solid rgba(147, 51, 234, .35);
+       background: rgba(147, 51, 234, .08);}
+.card:hover {transform: translateY(-4px);}
+.card h4 {margin: 0 0 .4rem; padding: 0;}
+
+/* Buttons and footer */
+.stButton > button {border-radius: 999px;}
+.footer {text-align: center; opacity: .6; font-size: .8rem; padding: 1.5rem 0 .5rem;}
